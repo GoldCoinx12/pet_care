@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    color: theme("colors.ink");
+    background: theme("colors.paper");
+    line-height: 1.6;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+}
+
+@layer components {
+  .button-primary {
+    @apply inline-flex min-h-[42px] items-center justify-center rounded-md border-0 bg-coral px-[18px] font-extrabold text-white shadow-[0_10px_24px_rgba(238,111,87,0.24)] transition hover:-translate-y-px;
+  }
+
+  .button-secondary {
+    @apply inline-flex min-h-[42px] items-center justify-center rounded-md border border-line bg-white/80 px-[18px] font-extrabold text-ink transition hover:-translate-y-px;
+  }
+
+  .section-shell {
+    @apply px-[clamp(18px,5vw,72px)] py-[clamp(50px,7vw,90px)];
+  }
+
+  .section-head {
+    @apply mx-auto mb-9 max-w-[760px] text-center;
+  }
+
+  .section-head h2 {
+    @apply m-0 text-[clamp(30px,4vw,48px)] leading-tight;
+  }
+
+  .section-head p {
+    @apply mx-auto mt-3 max-w-[620px] text-[17px] text-muted;
+  }
+
+  .form-field {
+    @apply grid gap-2 text-[15px] font-extrabold text-[#344054];
+  }
+
+  .form-control {
+    @apply min-h-[46px] rounded-md border border-line bg-white px-3 text-base font-normal text-ink outline-none transition focus:border-mint focus:shadow-[0_0_0_3px_rgba(47,143,131,0.14)];
+  }
+}
+
+.hero-art {
+  background:
+    linear-gradient(90deg, rgba(255, 253, 248, 0.96) 0%, rgba(255, 253, 248, 0.82) 44%, rgba(255, 253, 248, 0.2) 100%),
+    url("data:image/svg+xml,%3Csvg width='1400' height='900' viewBox='0 0 1400 900' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='1400' height='900' fill='%23d7ece6'/%3E%3Cpath d='M0 704c133-54 297-66 453-31s272 110 418 96c147-14 211-118 355-138 82-11 143 9 174 24v245H0Z' fill='%23fffdf8'/%3E%3Ccircle cx='1055' cy='362' r='200' fill='%23ffffff' opacity='.82'/%3E%3Cellipse cx='1055' cy='552' rx='300' ry='98' fill='%231f625b' opacity='.13'/%3E%3Cpath d='M936 516c28-89 87-160 156-160 66 0 131 67 166 160 15 42-13 88-58 88H992c-43 0-69-45-56-88Z' fill='%23f2a08f'/%3E%3Ccircle cx='1015' cy='383' r='62' fill='%23f6d6b8'/%3E%3Ccircle cx='1170' cy='383' r='62' fill='%23f6d6b8'/%3E%3Cpath d='M989 367c-9-52 17-99 54-105 37-7 73 30 83 82' fill='%238f5d3e'/%3E%3Cpath d='M1160 344c10-52 45-88 82-82 37 7 62 53 54 105' fill='%238f5d3e'/%3E%3Cellipse cx='1093' cy='430' rx='118' ry='95' fill='%23f7c79d'/%3E%3Ccircle cx='1048' cy='414' r='12' fill='%23202124'/%3E%3Ccircle cx='1140' cy='414' r='12' fill='%23202124'/%3E%3Cpath d='M1082 448c9 8 23 8 32 0' stroke='%23202124' stroke-width='9' stroke-linecap='round' fill='none'/%3E%3Cpath d='M1098 443v28' stroke='%23202124' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='1290' cy='245' r='42' fill='%23ffffff' opacity='.9'/%3E%3Ccircle cx='1342' cy='184' r='24' fill='%23ffffff' opacity='.75'/%3E%3Ccircle cx='778' cy='255' r='34' fill='%23ffffff' opacity='.78'/%3E%3Cpath d='M799 602c19-56 59-91 103-86 29 3 52 24 61 51' stroke='%232f8f83' stroke-width='18' stroke-linecap='round' fill='none' opacity='.65'/%3E%3C/svg%3E");
+  background-position: center;
+  background-size: cover;
+}
